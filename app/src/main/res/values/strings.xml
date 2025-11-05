@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HealthPlanner</string>
+    <!-- Placeholder; will be overridden by google-services.json generation -->
+    <string name="default_web_client_id">REPLACE_WITH_CLIENT_ID</string>
+</resources>
+

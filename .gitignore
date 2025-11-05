@@ -1,0 +1,23 @@
+# Android/Gradle
+.gradle/
+**/build/
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Firebase & secrets
+app/google-services.json
+*.keystore
+*.jks
+keystore.properties
+.env
+
+# Misc
+captures/
+*.log
+
+
